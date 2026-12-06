@@ -7,7 +7,7 @@
    "home-1"
   ],
   "ld": true,
-  "rootChars": 27254
+  "rootChars": 27497
  },
  "algorithms": {
   "path": "/algorithms/",
@@ -19,7 +19,7 @@
    "algorithms-3"
   ],
   "ld": true,
-  "rootChars": 394333
+  "rootChars": 394401
  },
  "how-to-solve": {
   "path": "/how-to-solve/",
@@ -29,7 +29,7 @@
    "how-to-solve-1"
   ],
   "ld": true,
-  "rootChars": 102864
+  "rootChars": 102932
  },
  "about": {
   "path": "/about/",
@@ -39,7 +39,7 @@
    "about-1"
   ],
   "ld": true,
-  "rootChars": 5466
+  "rootChars": 5534
  },
  "privacy": {
   "path": "/privacy/",
@@ -49,7 +49,17 @@
    "privacy-1"
   ],
   "ld": true,
-  "rootChars": 5592
+  "rootChars": 5660
+ },
+ "solver-camera": {
+  "path": "/solver/camera/",
+  "title": "Rubik's Cube Solver With Camera — Scan All 6 Faces in Your Browser",
+  "desc": "Scan your Rubik's Cube with a phone or laptop camera and solve it free: the 6-face order, light and Torch tips, fixing misread stickers, browsers and privacy.",
+  "parts": [
+   "solver-camera-1"
+  ],
+  "ld": true,
+  "rootChars": 8049
  },
  "zh-home": {
   "path": "/zh/",
@@ -59,7 +69,7 @@
    "zh-home-1"
   ],
   "ld": true,
-  "rootChars": 22381
+  "rootChars": 22430
  },
  "zh-algorithms": {
   "path": "/zh/algorithms/",
@@ -91,6 +101,6 @@
    "not-found-1"
   ],
   "ld": false,
-  "rootChars": 2678
+  "rootChars": 2746
  }
 }
