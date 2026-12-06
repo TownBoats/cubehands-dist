@@ -19,7 +19,7 @@
    "algorithms-3"
   ],
   "ld": true,
-  "rootChars": 394401
+  "rootChars": 394753
  },
  "how-to-solve": {
   "path": "/how-to-solve/",
@@ -60,6 +60,46 @@
   ],
   "ld": true,
   "rootChars": 8049
+ },
+ "algorithms-cfop": {
+  "path": "/algorithms/cfop/",
+  "title": "CFOP Method: F2L, OLL and PLL Algorithms With Finger Tricks",
+  "desc": "Learn the CFOP method step by step: Cross, F2L, OLL and PLL algorithms with recognition diagrams, finger tricks and slow-motion 3D hand demos.",
+  "parts": [
+   "algorithms-cfop-1"
+  ],
+  "ld": true,
+  "rootChars": 87176
+ },
+ "algorithms-f2l": {
+  "path": "/algorithms/f2l/",
+  "title": "F2L Algorithms: All 41 Cases With 3D Finger Tricks",
+  "desc": "All 41 F2L algorithms for the CFOP method, with the essential 10 to learn first. Each case has a diagram, finger tricks, setup moves and a 3D hand demo.",
+  "parts": [
+   "algorithms-f2l-1"
+  ],
+  "ld": true,
+  "rootChars": 145490
+ },
+ "algorithms-oll": {
+  "path": "/algorithms/oll/",
+  "title": "OLL Algorithms: All 57 Cases and 2-Look OLL With 3D Hands",
+  "desc": "All 57 OLL algorithms plus 2-Look OLL (10) for beginners. Each case has a recognition diagram, finger tricks, setup moves and a slow-motion 3D hand demo.",
+  "parts": [
+   "algorithms-oll-1"
+  ],
+  "ld": true,
+  "rootChars": 148598
+ },
+ "algorithms-pll": {
+  "path": "/algorithms/pll/",
+  "title": "PLL Algorithms: All 21 Cases and 2-Look PLL With 3D Hands",
+  "desc": "All 21 PLL algorithms plus 2-Look PLL (6) for beginners. Each case has arrows for recognition, finger tricks, setup moves and a slow-motion 3D hand demo.",
+  "parts": [
+   "algorithms-pll-1"
+  ],
+  "ld": true,
+  "rootChars": 78447
  },
  "zh-home": {
   "path": "/zh/",
