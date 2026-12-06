@@ -1,0 +1,96 @@
+{
+ "home": {
+  "path": "/",
+  "title": "Rubik's Cube Solver — 3D Hands, Camera Scan &amp; Photos | CubeHands",
+  "desc": "Free online 3x3 Rubik's Cube solver. Paint in 2D/3D, scan 6 faces by camera, or upload photos — then follow 3D rigged hands step by step at 0.25x–2x speed.",
+  "parts": [
+   "home-1"
+  ],
+  "ld": true,
+  "rootBytes": 26208
+ },
+ "algorithms": {
+  "path": "/algorithms/",
+  "title": "Rubik's Cube Algorithms: Beginner, F2L, OLL &amp; PLL | CubeHands",
+  "desc": "Complete 3x3 Rubik's Cube algorithms cheat sheet: Beginner method, F2L, 2-Look &amp; Full OLL (57) and PLL (21) with 2D diagrams and slow-motion 3D hand demos.",
+  "parts": [
+   "algorithms-1",
+   "algorithms-2",
+   "algorithms-3"
+  ],
+  "ld": true,
+  "rootBytes": 393881
+ },
+ "how-to-solve": {
+  "path": "/how-to-solve/",
+  "title": "How to Solve a 3x3 Rubik's Cube: Beginner Steps &amp; Algorithms",
+  "desc": "Learn how to solve a 3x3 Rubik's Cube in 7 beginner steps — most people get their first solve in an afternoon. Diagrams, 3D hand demos and a printable PDF.",
+  "parts": [
+   "how-to-solve-1"
+  ],
+  "ld": true,
+  "rootBytes": 102697
+ },
+ "about": {
+  "path": "/about/",
+  "title": "About CubeHands — 3D Rigged Hands &amp; Client-Side Cube Solver",
+  "desc": "See how CubeHands combines inverse-kinematics WebXR 3D hands, illumination-invariant vision, and Web Worker solvers to make cubing visual and private.",
+  "parts": [
+   "about-1"
+  ],
+  "ld": true,
+  "rootBytes": 5466
+ },
+ "privacy": {
+  "path": "/privacy/",
+  "title": "Privacy Policy — 100% Local Camera &amp; Photo Scanner | CubeHands",
+  "desc": "CubeHands Privacy Policy: webcam streams and uploaded Rubik's Cube photos are processed 100% locally in your browser memory and never sent to a server.",
+  "parts": [
+   "privacy-1"
+  ],
+  "ld": true,
+  "rootBytes": 5592
+ },
+ "zh-home": {
+  "path": "/zh/",
+  "title": "在线魔方还原器（三阶求解器）：拍照识别+3D手势 | CubeHands",
+  "desc": "免费在线三阶魔方还原器：展开图涂色、摄像头扫描六面或上传 6 张照片自动识别色块，给出约 20 步最优解、CFOP 与层先法解法，3D 双手 0.25x–2x 慢动作逐步演示。",
+  "parts": [
+   "zh-home-1"
+  ],
+  "ld": true,
+  "rootBytes": 22381
+ },
+ "zh-algorithms": {
+  "path": "/zh/algorithms/",
+  "title": "三阶魔方公式大全：层先法、F2L、OLL与PLL | CubeHands",
+  "desc": "三阶魔方公式速查表：转动符号图解、新手层先法 7 个公式、F2L 41 种情况、两步法与完整 OLL（57）/ PLL（21），每个公式都有顶面图案和 3D 双手慢动作演示。",
+  "parts": [
+   "zh-algorithms-1",
+   "zh-algorithms-2",
+   "zh-algorithms-3"
+  ],
+  "ld": true,
+  "rootBytes": 372415
+ },
+ "zh-how-to-solve": {
+  "path": "/zh/how-to-solve/",
+  "title": "三阶魔方还原教程：新手层先法七步口诀图解 | CubeHands",
+  "desc": "零基础三阶魔方七步还原教程：从底层白十字、「上左下右」右手公式，到顶层黄十字、小鱼公式和顶层角棱归位。每一步都有握法图解和 3D 双手慢动作，一个下午学会复原。",
+  "parts": [
+   "zh-how-to-solve-1"
+  ],
+  "ld": true,
+  "rootBytes": 92885
+ },
+ "not-found": {
+  "path": "404",
+  "title": "Page Not Found | CubeHands",
+  "desc": "This page doesn't exist. Solve your Rubik's Cube, learn the beginner method or browse 3x3 algorithms on CubeHands.",
+  "parts": [
+   "not-found-1"
+  ],
+  "ld": false,
+  "rootBytes": 2678
+ }
+}
