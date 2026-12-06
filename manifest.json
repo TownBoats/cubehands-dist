@@ -1,7 +1,7 @@
 {
  "home": {
   "path": "/",
-  "title": "Rubik's Cube Solver — 3D Hands, Camera Scan &amp; Photos | CubeHands",
+  "title": "Rubik's Cube Solver — 3D Hands, Camera Scan &amp; Photos",
   "desc": "Free online 3x3 Rubik's Cube solver. Paint in 2D/3D, scan 6 faces by camera, or upload photos — then follow 3D rigged hands step by step at 0.25x–2x speed.",
   "parts": [
    "home-1"
@@ -19,7 +19,7 @@
    "algorithms-3"
   ],
   "ld": true,
-  "rootChars": 394161
+  "rootChars": 394333
  },
  "how-to-solve": {
   "path": "/how-to-solve/",
@@ -71,7 +71,7 @@
    "zh-algorithms-3"
   ],
   "ld": true,
-  "rootChars": 372415
+  "rootChars": 372529
  },
  "zh-how-to-solve": {
   "path": "/zh/how-to-solve/",
