@@ -53,7 +53,7 @@
  },
  "solver-camera": {
   "path": "/solver/camera/",
-  "title": "Rubik's Cube Solver With Camera — Scan All 6 Faces in Your Browser",
+  "title": "Rubik's Cube Solver With Camera: Scan 6 Faces in a Browser",
   "desc": "Scan your Rubik's Cube with a phone or laptop camera and solve it free: the 6-face order, light and Torch tips, fixing misread stickers, browsers and privacy.",
   "parts": [
    "solver-camera-1"
