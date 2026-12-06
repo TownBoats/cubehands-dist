@@ -7,19 +7,17 @@
    "home-1"
   ],
   "ld": true,
-  "rootChars": 27497
+  "rootChars": 27617
  },
  "algorithms": {
   "path": "/algorithms/",
-  "title": "Rubik's Cube Algorithms: Beginner, F2L, OLL &amp; PLL | CubeHands",
-  "desc": "Complete 3x3 Rubik's Cube algorithms cheat sheet: Beginner method, F2L, 2-Look &amp; Full OLL (57) and PLL (21) with 2D diagrams and slow-motion 3D hand demos.",
+  "title": "Rubik's Cube Algorithms: Beginner, F2L, OLL &amp; PLL",
+  "desc": "3x3 Rubik's Cube algorithms cheat sheet: Beginner method, key F2L cases, 2-Look OLL and PLL, plus all 57 OLL and 21 PLL — with diagrams and 3D hand demos.",
   "parts": [
-   "algorithms-1",
-   "algorithms-2",
-   "algorithms-3"
+   "algorithms-1"
   ],
   "ld": true,
-  "rootChars": 394753
+  "rootChars": 126007
  },
  "how-to-solve": {
   "path": "/how-to-solve/",
@@ -29,7 +27,7 @@
    "how-to-solve-1"
   ],
   "ld": true,
-  "rootChars": 102932
+  "rootChars": 103041
  },
  "about": {
   "path": "/about/",
@@ -39,7 +37,7 @@
    "about-1"
   ],
   "ld": true,
-  "rootChars": 5534
+  "rootChars": 5654
  },
  "privacy": {
   "path": "/privacy/",
@@ -49,7 +47,7 @@
    "privacy-1"
   ],
   "ld": true,
-  "rootChars": 5660
+  "rootChars": 5780
  },
  "solver-camera": {
   "path": "/solver/camera/",
@@ -59,7 +57,7 @@
    "solver-camera-1"
   ],
   "ld": true,
-  "rootChars": 8049
+  "rootChars": 8169
  },
  "algorithms-cfop": {
   "path": "/algorithms/cfop/",
@@ -69,7 +67,7 @@
    "algorithms-cfop-1"
   ],
   "ld": true,
-  "rootChars": 87176
+  "rootChars": 87388
  },
  "algorithms-f2l": {
   "path": "/algorithms/f2l/",
@@ -79,7 +77,7 @@
    "algorithms-f2l-1"
   ],
   "ld": true,
-  "rootChars": 145490
+  "rootChars": 145651
  },
  "algorithms-oll": {
   "path": "/algorithms/oll/",
@@ -89,7 +87,7 @@
    "algorithms-oll-1"
   ],
   "ld": true,
-  "rootChars": 148598
+  "rootChars": 148788
  },
  "algorithms-pll": {
   "path": "/algorithms/pll/",
@@ -99,7 +97,17 @@
    "algorithms-pll-1"
   ],
   "ld": true,
-  "rootChars": 78447
+  "rootChars": 78637
+ },
+ "notation": {
+  "path": "/notation/",
+  "title": "Rubik's Cube Notation: Every Move Explained With 3D Hands",
+  "desc": "Rubik's Cube notation explained: R, U, F and their prime and double turns, wide moves, M/E/S slices and x/y/z rotations. Tap any move to watch 3D hands.",
+  "parts": [
+   "notation-1"
+  ],
+  "ld": true,
+  "rootChars": 26322
  },
  "zh-home": {
   "path": "/zh/",
@@ -109,19 +117,17 @@
    "zh-home-1"
   ],
   "ld": true,
-  "rootChars": 22430
+  "rootChars": 22495
  },
  "zh-algorithms": {
   "path": "/zh/algorithms/",
   "title": "三阶魔方公式大全：层先法、F2L、OLL与PLL | CubeHands",
-  "desc": "三阶魔方公式速查表：转动符号图解、新手层先法 7 个公式、F2L 41 种情况、两步法与完整 OLL（57）/ PLL（21），每个公式都有顶面图案和 3D 双手慢动作演示。",
+  "desc": "三阶魔方公式速查表：转动符号图解、新手层先法 7 个公式、F2L 核心情况、两步 OLL 与 PLL，并链到完整 OLL（57）/ PLL（21），每个公式都有顶面图案和 3D 双手演示。",
   "parts": [
-   "zh-algorithms-1",
-   "zh-algorithms-2",
-   "zh-algorithms-3"
+   "zh-algorithms-1"
   ],
   "ld": true,
-  "rootChars": 372529
+  "rootChars": 114983
  },
  "zh-how-to-solve": {
   "path": "/zh/how-to-solve/",
@@ -131,7 +137,47 @@
    "zh-how-to-solve-1"
   ],
   "ld": true,
-  "rootChars": 92885
+  "rootChars": 92950
+ },
+ "zh-algorithms-cfop": {
+  "path": "/zh/algorithms/cfop/",
+  "title": "CFOP 魔方公式：F2L、OLL、PLL 与手指技巧",
+  "desc": "CFOP 速拧解法全套公式：十字、F2L、OLL、PLL 四步讲解和学习顺序，入门要学的 26 个公式都有识别图、指法和 3D 双手慢动作演示。",
+  "parts": [
+   "zh-algorithms-cfop-1"
+  ],
+  "ld": true,
+  "rootChars": 81866
+ },
+ "zh-algorithms-f2l": {
+  "path": "/zh/algorithms/f2l/",
+  "title": "F2L 公式大全：41 种情况与 3D 手指演示",
+  "desc": "F2L（前两层）全部 41 种情况的公式，先学核心 10 个。每种情况都有识别图、握法与指法、打乱步骤和 3D 双手慢动作演示，免费在线查看。",
+  "parts": [
+   "zh-algorithms-f2l-1"
+  ],
+  "ld": true,
+  "rootChars": 138446
+ },
+ "zh-algorithms-oll": {
+  "path": "/zh/algorithms/oll/",
+  "title": "OLL 公式大全：57 个完整 OLL 与两步 OLL",
+  "desc": "完整 OLL 全部 57 个公式，加上新手用的两步 OLL 10 个公式。每个情况都有顶面识别图、指法、打乱步骤和 3D 双手慢动作演示，免费在线查看。",
+  "parts": [
+   "zh-algorithms-oll-1"
+  ],
+  "ld": true,
+  "rootChars": 139772
+ },
+ "zh-algorithms-pll": {
+  "path": "/zh/algorithms/pll/",
+  "title": "PLL 公式大全：21 个完整 PLL 与两步 PLL",
+  "desc": "完整 PLL 全部 21 个公式，加上新手用的两步 PLL 6 个公式。每个情况都有换位箭头图、指法、打乱步骤和 3D 双手慢动作演示，免费在线查看。",
+  "parts": [
+   "zh-algorithms-pll-1"
+  ],
+  "ld": true,
+  "rootChars": 74695
  },
  "not-found": {
   "path": "404",
@@ -141,6 +187,6 @@
    "not-found-1"
   ],
   "ld": false,
-  "rootChars": 2746
+  "rootChars": 2866
  }
 }
