@@ -7,7 +7,7 @@
    "home-1"
   ],
   "ld": true,
-  "rootChars": 26208
+  "rootChars": 27254
  },
  "algorithms": {
   "path": "/algorithms/",
@@ -19,7 +19,7 @@
    "algorithms-3"
   ],
   "ld": true,
-  "rootChars": 393881
+  "rootChars": 394161
  },
  "how-to-solve": {
   "path": "/how-to-solve/",
@@ -29,7 +29,7 @@
    "how-to-solve-1"
   ],
   "ld": true,
-  "rootChars": 102697
+  "rootChars": 102864
  },
  "about": {
   "path": "/about/",
@@ -43,7 +43,7 @@
  },
  "privacy": {
   "path": "/privacy/",
-  "title": "Privacy Policy — 100% Local Camera &amp; Photo Scanner | CubeHands",
+  "title": "Privacy Policy — Local Camera &amp; Photo Scanner | CubeHands",
   "desc": "CubeHands Privacy Policy: webcam streams and uploaded Rubik's Cube photos are processed 100% locally in your browser memory and never sent to a server.",
   "parts": [
    "privacy-1"
