@@ -7,7 +7,7 @@
    "home-1"
   ],
   "ld": true,
-  "rootChars": 26208
+  "rootChars": 26202
  },
  "algorithms": {
   "path": "/algorithms/",
@@ -19,7 +19,7 @@
    "algorithms-3"
   ],
   "ld": true,
-  "rootChars": 393881
+  "rootChars": 393875
  },
  "how-to-solve": {
   "path": "/how-to-solve/",
@@ -29,7 +29,7 @@
    "how-to-solve-1"
   ],
   "ld": true,
-  "rootChars": 102697
+  "rootChars": 102691
  },
  "about": {
   "path": "/about/",
@@ -39,7 +39,7 @@
    "about-1"
   ],
   "ld": true,
-  "rootChars": 5466
+  "rootChars": 5460
  },
  "privacy": {
   "path": "/privacy/",
@@ -49,7 +49,7 @@
    "privacy-1"
   ],
   "ld": true,
-  "rootChars": 5592
+  "rootChars": 5586
  },
  "zh-home": {
   "path": "/zh/",
@@ -59,7 +59,7 @@
    "zh-home-1"
   ],
   "ld": true,
-  "rootChars": 22381
+  "rootChars": 22375
  },
  "zh-algorithms": {
   "path": "/zh/algorithms/",
@@ -71,7 +71,7 @@
    "zh-algorithms-3"
   ],
   "ld": true,
-  "rootChars": 372415
+  "rootChars": 372409
  },
  "zh-how-to-solve": {
   "path": "/zh/how-to-solve/",
@@ -81,7 +81,7 @@
    "zh-how-to-solve-1"
   ],
   "ld": true,
-  "rootChars": 92885
+  "rootChars": 92879
  },
  "not-found": {
   "path": "404",
@@ -91,6 +91,6 @@
    "not-found-1"
   ],
   "ld": false,
-  "rootChars": 2678
+  "rootChars": 2672
  }
 }
