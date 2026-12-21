@@ -7,7 +7,7 @@
    "home-1"
   ],
   "ld": true,
-  "rootChars": 27617
+  "rootChars": 28160
  },
  "algorithms": {
   "path": "/algorithms/",
@@ -17,7 +17,7 @@
    "algorithms-1"
   ],
   "ld": true,
-  "rootChars": 126007
+  "rootChars": 127097
  },
  "how-to-solve": {
   "path": "/how-to-solve/",
@@ -27,17 +27,17 @@
    "how-to-solve-1"
   ],
   "ld": true,
-  "rootChars": 103041
+  "rootChars": 103645
  },
  "about": {
   "path": "/about/",
   "title": "About CubeHands — 3D Rigged Hands &amp; Client-Side Cube Solver",
-  "desc": "See how CubeHands combines inverse-kinematics WebXR 3D hands, illumination-invariant vision, and Web Worker solvers to make cubing visual and private.",
+  "desc": "See how CubeHands combines animated 3D hands, illumination-invariant vision, and Web Worker solvers to make cubing visual and private.",
   "parts": [
    "about-1"
   ],
   "ld": true,
-  "rootChars": 5654
+  "rootChars": 5753
  },
  "privacy": {
   "path": "/privacy/",
@@ -47,7 +47,7 @@
    "privacy-1"
   ],
   "ld": true,
-  "rootChars": 5780
+  "rootChars": 5918
  },
  "solver-camera": {
   "path": "/solver/camera/",
@@ -57,7 +57,27 @@
    "solver-camera-1"
   ],
   "ld": true,
-  "rootChars": 8169
+  "rootChars": 8307
+ },
+ "pro-solves": {
+  "path": "/pro-solves/",
+  "title": "Pro 3×3 Solves and Finger Tricks in 3D | CubeHands",
+  "desc": "Study Yiheng Wang and Xuanyi Geng with competition footage and 3D replays. Watch full solves at race pace or slow down a phase to practise each finger trick.",
+  "parts": [
+   "pro-solves-1"
+  ],
+  "ld": true,
+  "rootChars": 17012
+ },
+ "zh-pro-solves": {
+  "path": "/zh/pro-solves/",
+  "title": "三阶魔方高手指法复盘与 3D 慢放 | CubeHands",
+  "desc": "跟着王艺衡和耿暄一的三阶魔方比赛录像，逐步复盘十字、前两层和顶层的还原思路。用 3D 双手慢放观察手腕转动和食指拨动，选取关键公式分段跟练。",
+  "parts": [
+   "zh-pro-solves-1"
+  ],
+  "ld": true,
+  "rootChars": 15298
  },
  "algorithms-cfop": {
   "path": "/algorithms/cfop/",
@@ -67,7 +87,7 @@
    "algorithms-cfop-1"
   ],
   "ld": true,
-  "rootChars": 87388
+  "rootChars": 87931
  },
  "algorithms-f2l": {
   "path": "/algorithms/f2l/",
@@ -77,7 +97,7 @@
    "algorithms-f2l-1"
   ],
   "ld": true,
-  "rootChars": 145651
+  "rootChars": 146194
  },
  "algorithms-oll": {
   "path": "/algorithms/oll/",
@@ -87,7 +107,7 @@
    "algorithms-oll-1"
   ],
   "ld": true,
-  "rootChars": 148788
+  "rootChars": 149331
  },
  "algorithms-pll": {
   "path": "/algorithms/pll/",
@@ -97,7 +117,7 @@
    "algorithms-pll-1"
   ],
   "ld": true,
-  "rootChars": 78637
+  "rootChars": 79180
  },
  "notation": {
   "path": "/notation/",
@@ -107,7 +127,7 @@
    "notation-1"
   ],
   "ld": true,
-  "rootChars": 26322
+  "rootChars": 27412
  },
  "zh-home": {
   "path": "/zh/",
@@ -117,7 +137,7 @@
    "zh-home-1"
   ],
   "ld": true,
-  "rootChars": 22495
+  "rootChars": 22948
  },
  "zh-algorithms": {
   "path": "/zh/algorithms/",
@@ -127,7 +147,7 @@
    "zh-algorithms-1"
   ],
   "ld": true,
-  "rootChars": 114983
+  "rootChars": 115731
  },
  "zh-how-to-solve": {
   "path": "/zh/how-to-solve/",
@@ -137,7 +157,7 @@
    "zh-how-to-solve-1"
   ],
   "ld": true,
-  "rootChars": 92950
+  "rootChars": 93435
  },
  "zh-algorithms-cfop": {
   "path": "/zh/algorithms/cfop/",
@@ -147,7 +167,7 @@
    "zh-algorithms-cfop-1"
   ],
   "ld": true,
-  "rootChars": 81866
+  "rootChars": 82319
  },
  "zh-algorithms-f2l": {
   "path": "/zh/algorithms/f2l/",
@@ -157,7 +177,7 @@
    "zh-algorithms-f2l-1"
   ],
   "ld": true,
-  "rootChars": 138446
+  "rootChars": 138899
  },
  "zh-algorithms-oll": {
   "path": "/zh/algorithms/oll/",
@@ -167,7 +187,7 @@
    "zh-algorithms-oll-1"
   ],
   "ld": true,
-  "rootChars": 139772
+  "rootChars": 140225
  },
  "zh-algorithms-pll": {
   "path": "/zh/algorithms/pll/",
@@ -177,7 +197,7 @@
    "zh-algorithms-pll-1"
   ],
   "ld": true,
-  "rootChars": 74695
+  "rootChars": 75148
  },
  "not-found": {
   "path": "404",
@@ -187,6 +207,6 @@
    "not-found-1"
   ],
   "ld": false,
-  "rootChars": 2866
+  "rootChars": 3004
  }
 }
