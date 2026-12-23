@@ -17,7 +17,7 @@
    "algorithms-1"
   ],
   "ld": true,
-  "rootChars": 127097
+  "rootChars": 127188
  },
  "how-to-solve": {
   "path": "/how-to-solve/",
@@ -79,6 +79,26 @@
   "ld": true,
   "rootChars": 15298
  },
+ "f2l-practice": {
+  "path": "/f2l-practice/",
+  "title": "F2L Finger Trick Trainer for All 41 Cases | CubeHands",
+  "desc": "Practise all 41 F2L cases with 3D hands. Watch each move slowly, follow the inverse to reset your cube, then try the same sequence at speed.",
+  "parts": [
+   "f2l-practice-1"
+  ],
+  "ld": true,
+  "rootChars": 17168
+ },
+ "zh-f2l-practice": {
+  "path": "/zh/f2l-practice/",
+  "title": "F2L 指法训练器，41 种情况逐步跟练 | CubeHands",
+  "desc": "用 3D 双手跟练三阶魔方全部 41 种 F2L 情况。先慢放看清手指落点，跟着逆公式回到起始局面，再看快速连拧。支持切换视角、单步播放和分段循环。",
+  "parts": [
+   "zh-f2l-practice-1"
+  ],
+  "ld": true,
+  "rootChars": 15824
+ },
  "algorithms-cfop": {
   "path": "/algorithms/cfop/",
   "title": "CFOP Method: F2L, OLL and PLL Algorithms With Finger Tricks",
@@ -87,7 +107,7 @@
    "algorithms-cfop-1"
   ],
   "ld": true,
-  "rootChars": 87931
+  "rootChars": 88022
  },
  "algorithms-f2l": {
   "path": "/algorithms/f2l/",
@@ -97,7 +117,7 @@
    "algorithms-f2l-1"
   ],
   "ld": true,
-  "rootChars": 146194
+  "rootChars": 146285
  },
  "algorithms-oll": {
   "path": "/algorithms/oll/",
@@ -147,7 +167,7 @@
    "zh-algorithms-1"
   ],
   "ld": true,
-  "rootChars": 115731
+  "rootChars": 115814
  },
  "zh-how-to-solve": {
   "path": "/zh/how-to-solve/",
@@ -167,7 +187,7 @@
    "zh-algorithms-cfop-1"
   ],
   "ld": true,
-  "rootChars": 82319
+  "rootChars": 82402
  },
  "zh-algorithms-f2l": {
   "path": "/zh/algorithms/f2l/",
@@ -177,7 +197,7 @@
    "zh-algorithms-f2l-1"
   ],
   "ld": true,
-  "rootChars": 138899
+  "rootChars": 138982
  },
  "zh-algorithms-oll": {
   "path": "/zh/algorithms/oll/",
